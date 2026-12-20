@@ -13,9 +13,12 @@ Aktuelle Version: **v4.7.6**
 | [`Systeminfo-Iobroker2.js`](Systeminfo-Iobroker2.js) | JavaScript-Adapter-Skript (öffentliche Defaults, ohne Haus-CONFIG) |
 | [`grafana/iobroker-prozessmonitor-v4.7.2-komplett.json`](grafana/iobroker-prozessmonitor-v4.7.2-komplett.json) | Grafana 10.4, InfluxDB 1.x (InfluxQL) |
 | [`grafana/iobroker-prozessmonitor-v4.7.2-flux.json`](grafana/iobroker-prozessmonitor-v4.7.2-flux.json) | Grafana 10.4, InfluxDB 2.x (Flux) |
+| [`FORUM.md`](FORUM.md) | Bedienung, Influx-Logging, Datenpunkte, Copy-Paste fürs Forum |
 | [`CHANGELOG.md`](CHANGELOG.md) | Versionshistorie |
 
 HTML ist **kein** Extra-File: das Skript schreibt `0_userdata.0.Systeminfos.ioBroker.Prozesse.DashboardHTML` (VIS / Jarvis / iQontrol).
+
+Einstellungen, Influx je Datenpunkttyp, neue DPs und die Forum-Beschreibung stehen in [`FORUM.md`](FORUM.md) — diese README nur Installation und Dateien.
 
 ## Installation
 
@@ -38,6 +41,8 @@ Nach dem Import **oben in der Variablenleiste** wählen:
 Measurement (Flux) = State-ID, Field `value`. JSON-Tabellen **nicht** historisieren — die kommen per Infinity/REST.
 
 Influx 1.x **und** 2.x: `CONFIG.INFLUXINSTANCE` ist die **Adapter-Instanz**, nicht die Server-Version. Grafana: InfluxQL-JSON bei 1.x, Flux-JSON bei 2.x.
+
+Welche DPs historisieren, Pulse vs. JSON/REST: siehe [`FORUM.md`](FORUM.md).
 
 ## Hinweis zur öffentlichen Kopie
 
