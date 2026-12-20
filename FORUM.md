@@ -10,6 +10,8 @@ Aktuelle Dateien (GitHub, ohne persönliche CONFIG):
 - Changelog: https://github.com/crunchip77/Systeminfo-Iobroker2/blob/main/CHANGELOG.md
 - Release v4.7.6: https://github.com/crunchip77/Systeminfo-Iobroker2/releases/tag/v4.7.6
 
+Screenshots (HTML + Grafana): https://github.com/crunchip77/Systeminfo-Iobroker2/tree/main/docs/screenshots
+
 Nach dem Kopieren in den JavaScript-Adapter: `CONFIG.INFLUXINSTANCE` auf **deine** Instanz setzen, Telegram nur bei Bedarf einschalten. Grafana: nach Import `DS_INFLUXDB`, `DS_INFINITY` und `iobroker_url` in der Variablenleiste wählen.
 
 Das Script nutzt Standard-States wie `system.adapter.*` und `system.host.*` und benötigt keinen zusätzlichen eigenen Adapter. Für Log-Tracking und die Erkennung degradierter Adapter wird `onLog` des JavaScript-Adapters benötigt.

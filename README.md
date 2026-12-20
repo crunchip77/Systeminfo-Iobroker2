@@ -6,6 +6,26 @@ Forum: [Prozess-Monitor Thread](https://forum.iobroker.net/topic/84053)
 
 Aktuelle Version: **v4.7.6**
 
+## Screenshots
+
+HTML-Dashboard (`DashboardHTML`):
+
+![HTML-Dashboard](docs/screenshots/html-dashboard.png)
+
+Grafana — Systemübersicht:
+
+![Grafana Übersicht](docs/screenshots/grafana-uebersicht.png)
+
+Grafana — CPU / Host / Restarts:
+
+![Grafana CPU Host](docs/screenshots/grafana-cpu-host.png)
+
+Grafana — Adapter-Health:
+
+![Grafana Adapter](docs/screenshots/grafana-adapter.png)
+
+Weitere Grafiken: [`docs/screenshots/`](docs/screenshots/).
+
 ## Dateien
 
 | Datei | Inhalt |
@@ -14,6 +34,7 @@ Aktuelle Version: **v4.7.6**
 | [`grafana/iobroker-prozessmonitor-v4.7.2-komplett.json`](grafana/iobroker-prozessmonitor-v4.7.2-komplett.json) | Grafana 10.4, InfluxDB 1.x (InfluxQL) |
 | [`grafana/iobroker-prozessmonitor-v4.7.2-flux.json`](grafana/iobroker-prozessmonitor-v4.7.2-flux.json) | Grafana 10.4, InfluxDB 2.x (Flux) |
 | [`FORUM.md`](FORUM.md) | Bedienung, Influx-Logging, Datenpunkte, Copy-Paste fürs Forum |
+| [`docs/screenshots/`](docs/screenshots/) | HTML- und Grafana-Grafiken |
 | [`CHANGELOG.md`](CHANGELOG.md) | Versionshistorie |
 
 HTML ist **kein** Extra-File: das Skript schreibt `0_userdata.0.Systeminfos.ioBroker.Prozesse.DashboardHTML` (VIS / Jarvis / iQontrol).
